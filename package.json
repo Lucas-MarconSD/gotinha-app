@@ -1,0 +1,21 @@
+{
+  "name": "gotinha-fofa",
+  "version": "1.0.0",
+  "description": "Aplicativo fofo de hidratação diária, alarmes carinhosos e agenda semanal (PWA + Android APK via Capacitor).",
+  "private": true,
+  "scripts": {
+    "build:sounds": "node scripts/generate-sounds.mjs",
+    "build:web": "node scripts/prepare-www.mjs",
+    "cap:sync": "npm run build:sounds && npm run build:web && npx cap sync android",
+    "apk:debug": "npm run cap:sync && cd android && gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/local-notifications": "^8.0.0",
+    "@fontsource/nunito": "^5.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Gotinha — Água, Alarmes & Agenda",
+  "short_name": "Gotinha",
+  "description": "Aplicativo fofo e delicado para acompanhar a meta diária de hidratação, gerenciar alarmes e organizar a agenda semanal.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6FAFF",
+  "theme_color": "#A7D8FF",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
