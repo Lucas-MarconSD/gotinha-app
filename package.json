@@ -2,6 +2,8 @@
   "name": "gotinha-fofa",
   "version": "1.0.0",
   "description": "Aplicativo fofo de hidratação diária, alarmes carinhosos e agenda semanal (PWA + Android APK via Capacitor).",
+  "author": "Lucas Marcon (@Lucas-MarconSD)",
+  "license": "MIT",
   "private": true,
   "scripts": {
     "build:sounds": "node scripts/generate-sounds.mjs",

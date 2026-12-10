@@ -58,3 +58,9 @@ No Android com o `Gotinha.apk` instalado:
 - `manifest.webmanifest` — Metadados PWA para instalação no celular.
 - `sw.js` — Service Worker para funcionamento offline quando servido via HTTP/HTTPS.
 - `assets/icon.svg` e `assets/icon-maskable.svg` — Ícones vetoriais fofos da gotinha.
+
+## 📄 Licença e Direitos Autorais
+
+Distribuído sob a **Licença MIT**. Consulte o arquivo [LICENSE](./LICENSE) para mais informações.
+
+`Copyright © 2026 Lucas Marcon (@Lucas-MarconSD)`
